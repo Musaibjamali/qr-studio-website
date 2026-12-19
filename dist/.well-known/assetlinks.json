@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.pages.qr_studio_did.twa",
+      "sha256_cert_fingerprints": [
+        "6D:66:E0:40:3A:80:A1:F0:B2:BE:23:1D:37:21:74:71:A4:B9:7B:C3:CC:25:14:84:42:C6:C4:70:94:61:D5:A4"
+      ]
+    }
+  }
+]
