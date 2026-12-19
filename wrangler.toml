@@ -1,0 +1,19 @@
+name = "qr-studio"
+account_id = "18af78d50b990dbd5c70b3580083d1f4"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+[vars]
+# Required for Dynamic QR short URLs. Host and X-Forwarded-Proto headers are intentionally ignored.
+PUBLIC_BASE_URL = "https://qr-studio-did.pages.dev"
+
+# Set via `wrangler pages secret put` (never commit real secrets here):
+# - RESEND_API_KEY
+# - CONTACT_TO_EMAIL
+# - CONTACT_FROM_EMAIL (optional)
+
+[[d1_databases]]
+binding = "DB"
+database_name = "qr-studio-db"
+database_id = "e783e028-3d9d-40aa-9672-cb337e54b5b7"
+migrations_dir = "migrations"

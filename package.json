@@ -1,0 +1,8 @@
+{
+  "name": "qr-studio-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "migrate:d1": "node scripts/migrate-json-to-d1.mjs"
+  }
+}
