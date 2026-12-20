@@ -3,4 +3,4 @@ Allow: /
 Disallow: /api/
 Disallow: /r/
 
-Sitemap: https://qr-studio-website.enzonic.dev/sitemap.xml
+Sitemap: https://qr-studio-did.pages.dev/sitemap.xml
