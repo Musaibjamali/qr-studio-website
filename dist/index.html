@@ -2747,7 +2747,7 @@ Invalid Empty Row,</textarea>
         $('activeTypeTitle').textContent = typeDef.title;
         $('activeTypeSubtitle').textContent = typeDef.subtitle;
         $('activeTypeIcon').innerHTML = `<i data-lucide="${typeDef.icon}" class="w-4 h-4"></i>`;
-        const vals = state.formValues[typeDef.id] || (state.formValues[typeDef.id] = {}), container = $('qrFormFields');
+        const vals = state.formValues[typeDef.id] || (state.formValues[typeDef.id] = Object.fromEntries(typeDef.fields.map(f => [f.id, f.default ?? '']))), container = $('qrFormFields');
         container.innerHTML = typeDef.fields.map(f => {
           const val = vals[f.id];
           if (f.type === 'select') {
